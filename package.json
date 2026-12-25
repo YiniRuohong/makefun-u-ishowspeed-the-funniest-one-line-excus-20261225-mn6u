@@ -1,0 +1,12 @@
+{
+  "name": "makefun-u-ishowspeed-the-funniest-one-line-excus-20261225-mn6u",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes the bounty artifact with an AI-built Node program.",
+  "scripts": {
+    "start": "node main.ts",
+    "selftest": "node selftest.ts"
+  },
+  "license": "MIT"
+}
